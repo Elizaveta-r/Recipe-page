@@ -34,6 +34,8 @@ body {
 main {
   margin: 123px 0;
   display: flex;
+  flex-direction: column;
+  gap: 2rem;
   justify-content: center;
   align-items: center;
   color: var(--stone-600);
@@ -125,6 +127,11 @@ h2 {
   display: flex;
   flex-direction: column;
   gap: 1.75rem;
+}
+
+.instructions,
+.nutrition {
+  gap: 1.2rem;
 }
 
 .ingredients-title,
